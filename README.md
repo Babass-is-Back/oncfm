@@ -27,7 +27,7 @@ Tester 4 algorithmes recommandés par l'agence européenne EMV (European Monetar
 	- l’application fonctionnelle qui permet de prédire la nature d’un billet en fonction des caractéristiques. 
 
 ## Livrables :   
-
+(Clic droit + ouvrir le lien dans un nouvel onglet)
 <p>
     <p><strong>Présentation : </stong></p>
     <a href="Livrables/oncfm-presentation.pdf" title="Voir la présentation">
